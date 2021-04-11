@@ -1,13 +1,13 @@
-# Welcome to the EnglishApp wiki!
+# Welcome to the _English App_ wiki!
 
-##  What is English App?
+##  What is _English App_?
 
 _English Study App_ aka _English App_ is a mobile application which is developed by 3 students of MPEI (Moscow Power Engineering Institute).
 The application is created in _Android Studio_. The programming language is Java.
 
 _English App_ is course work. Authors demonstrate how to use different _Android studio_ interface elements (lists, edit texts, buttons, fragments, modal dialog windows etc.) and how to work with _Firebase_.
 
-## Why English App is created?
+## Why _English App_ is created?
 
 English is the primary natively spoken language in many countries and territories. English is required in a lot of different jobs. Learning the language can be quite hard. And EnglishApp's main goal is to help people (mainly Russians) with it.
 
@@ -22,6 +22,12 @@ Users can:
 * take a test in a lesson
 * add, change and delete words using a vocabulary
 * communicate with other users
+
+## Authors
+
+Samoshkin Denis
+Sinegubkin Alexander
+Fedosenko Sophia
 
 ## Sources
 
