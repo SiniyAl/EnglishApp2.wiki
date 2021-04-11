@@ -25,9 +25,9 @@ Users can:
 
 ## Authors
 
-Samoshkin Denis
-Sinegubkin Alexander
-Fedosenko Sophia
+* Samoshkin Denis
+* Sinegubkin Alexander
+* Fedosenko Sophia
 
 ## Sources
 
